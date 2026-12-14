@@ -3,7 +3,7 @@
 agp = "9.5.3"
 gradle = "9.7.1"
 kotlin = "2.4.21"
-compose = "1.12.2"
+compose = "1.13.0"
 compileSdk = "37"
 compileSdkMinor = "1"
 minSdk = "24"
