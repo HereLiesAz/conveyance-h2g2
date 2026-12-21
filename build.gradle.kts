@@ -59,7 +59,7 @@ kotlin {
         }
         androidMain.dependencies {
             // WindowCompat, for H2g2Theme's status/navigation-bar icon tint (Theme.android.kt).
-            implementation("androidx.core:core-ktx:1.19.1")
+            implementation("androidx.core:core-ktx:1.20.0")
         }
         val desktopTest by getting {
             dependencies {
