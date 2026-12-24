@@ -44,7 +44,7 @@ kotlin {
             implementation(compose.foundation)
             implementation(compose.animation)
             implementation(compose.ui)
-            implementation("org.jetbrains.compose.ui:ui-backhandler:1.12.2")
+            implementation("org.jetbrains.compose.ui:ui-backhandler:1.13.0")
             // Azrienoch (the bundled typeface) and the ported screens' strings are Compose resources.
             implementation(compose.components.resources)
         }
