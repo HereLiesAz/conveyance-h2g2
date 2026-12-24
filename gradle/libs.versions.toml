@@ -2,7 +2,7 @@
 # Android Gradle plugin used to build the published Android variant.
 agp = "9.5.3"
 gradle = "9.7.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 compose = "1.12.2"
 compileSdk = "37"
 compileSdkMinor = "1"
